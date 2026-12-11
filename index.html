@@ -3,7 +3,7 @@
 </style><header><div class="tag" style="color:#e8c38b">History learning platform</div><h1>American History Mastery</h1><p>A Journey Through Time · A2–B1</p></header><main id="app"></main><script>
 (async function(){
 try {
-for(const file of ['config.js','module01.js','module02.js','app.js']){
+for(const file of ['config.js','module01.js','module02.js','module03.js','app.js']){
  await new Promise((resolve,reject)=>{const script=document.createElement('script');script.src=file+'?v='+Date.now();script.onload=resolve;script.onerror=()=>reject(new Error(file));document.body.appendChild(script);});
 }
 }catch(e){document.getElementById('app').textContent='Could not load '+e.message+'. Please reload the page.';}
