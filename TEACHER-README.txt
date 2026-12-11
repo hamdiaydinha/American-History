@@ -1,0 +1,8 @@
+AMERICAN HISTORY MASTERY — Version 1
+Upload index.html, config.js, module01.js and app.js to the root of a GitHub Pages repository. Open index.html through GitHub Pages. No installation needed. Only module 1 is implemented. To add modules, extend MODULES using the same structure (or load additional scripts after module01.js). Update releasedThrough in config.js only when ready. The previous module must be passed as well.
+Student numbers 1–35 are provisional. No PIN authentication in this version: local browser storage is not secure and does not sync. Students should use the same device/browser. Written work is checked for presence, not quality; teacher checks it manually. Mastery: 8/10 closed questions plus written tasks. Print/save as PDF from browser for review. No central teacher dashboard.
+IServ media folder: Geschichte / American History / Module 01. Required files are NOT included; obtain a map showing the 1492 route and John Vanderlyn's Landing of Columbus (1847), then save using the names below. Suggested source for painting: https://www.aoc.gov/explore-capitol-campus/art/landing-columbus . Verify map contents before assigning.
+M01_01_Columbus_First_Voyage.jpg
+M01_02_Landing_of_Columbus.jpg
+Teacher warm-up: show the painting. Ask: What can you see? Who is in the centre? Where are the Indigenous people? What might happen next? Is this an eyewitness source? Expected: Europeans dominate the scene, Indigenous people are at the edge; the painting was created centuries later. Use the image as a later interpretation, not a photograph of the event.
+Source adaptation: supplied Columbus text simplified and split; added pre-1492 Indigenous societies and consequences of colonization. The Age of Discovery is treated critically.
